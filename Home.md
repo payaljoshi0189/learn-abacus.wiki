@@ -2,7 +2,7 @@ Copyright 2018 Payal Joshi
 
 This web application aims to create a professional website for Mind Miracle which provides coaching classes for kids to learn abacus math.The goal of this project is to provide a coursera like platform for kids to learn abacus math at minimal cost. Currently, this application is a minimal viable product and I plan to continue working on this project so as to give its users a positive experience to its users.
 
-The application uses Node.js's express framework as its basis. Nodemailer.js is used to trigger to send an email so as to notify an admin of the newly received enquiry. Other than this, socket.io is used to provide a very basic chatting functionality for students to interact with their tutors. However, since authorization and authetication is not added yet, there is no way to distinguish between the user roles when they are chatting. Other tha this, the project is based of of a bootstrap template to give it a more professional look.Handlebars is used as a view engine. Other than these, the application also supports a google maps location feature as well as ```Facebook like``` button integration. 
+The application uses Node.js's express framework as its basis. Nodemailer.js is used to trigger to send an email so as to notify an admin of the newly received enquiry. Other than this, socket.io is used to provide a very basic chatting functionality for students to interact with their tutors. However, since authorization and authetication is not added yet, there is no way to distinguish between the user roles when they are chatting. Other tha this, the project is based of of a bootstrap template to give it a more professional look.Handlebars is used as a view engine. Other than these, the application also supports a ```Google maps``` location feature as well as ```Facebook like``` button integration. 
 
 **Build Instructions**:
 1. To successfully build the web application, please install [Node.js](https://nodejs.org/en/download/).
@@ -20,3 +20,6 @@ As discussed earlier, since at present this application is an MVP version of wha
 2. Advanced Online Tutoring similar to coursera
 3. Ability to upload/view video demos
 4. Scalability (to handle chatting/email, etc)
+
+License:
+Learn abacus is licensed under MIT license. Please see the [license](https://github.com/payaljoshi0189/learn-abacus/blob/master/LICENSE) for more details.
