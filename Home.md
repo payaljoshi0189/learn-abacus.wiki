@@ -20,6 +20,8 @@ The application uses Node.js's express framework as its basis. Nodemailer.js is 
 
 **Attributions**:
 
+[Bootstrap template](https://startbootstrap.com/template-overviews/business-casual/)
+
 All the images used in the project are licensed under CC (Creative Commons) License terms.
 The link to license terms and conditions is attached in the code. Proper attributions are added as described in the License file at all the required places.
 
