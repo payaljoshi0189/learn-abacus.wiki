@@ -13,8 +13,9 @@ The application uses Node.js's express framework as its basis. Nodemailer.js is 
 **Running the application**
 
 1. The application is deployed on the port 8000.
-2. Make sure that all the dependencies are downloaded successfully. 
-3. To run the application, go to a browser (preferebly google chrome), and open the [link](http://localhost:8000/views/index).
+2. In a terminal, go to the project directory and run the command ```npm install```. Make sure that all the dependencies are downloaded successfully.
+3. After installing the dependencies successfully, in the terminal window with the project directory as the current directory, run the command ```nodemon app.js``` .
+3. To view the application, go to a browser (preferably google chrome), and open the [link](http://localhost:8000/views/index).
 
 **Attributions**:
 
