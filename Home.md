@@ -1,4 +1,4 @@
-Copyright 2018 Payal Joshi
+**Copyright 2018 Payal Joshi**
 
 This web application aims to create a professional website for Mind Miracle which provides coaching classes for kids to learn abacus math.The goal of this project is to provide a coursera like platform for kids to learn abacus math at minimal cost. Currently, this application is a minimal viable product and I plan to continue working on this project so as to give its users a positive experience to its users.
 
@@ -13,6 +13,9 @@ The application uses Node.js's express framework as its basis. Nodemailer.js is 
 1. The application is deployed on the port 8000.
 2. Make sure that all the dependencies are downloaded successfully. 
 3. To run the application, go to a browser (preferebly google chrome), and open the [link](http://localhost:8000/views/index).
+
+**Attributions**:
+All the images used in the project are licensed under CC (Creative Commons) License terms.
 
 **Future Work**:
 As discussed earlier, since at present this application is an MVP version of what I have envisioned, there is plenty scope to improve/ work on it. Here is list of possible future work:
