@@ -19,6 +19,7 @@ The application uses Node.js's express framework as its basis. Nodemailer.js is 
 **Attributions**:
 
 All the images used in the project are licensed under CC (Creative Commons) License terms.
+The link to license terms and conditions is attached in the code. Proper attributions are added as described in the Licese file at all the places.
 
 **Future Work**:
 
