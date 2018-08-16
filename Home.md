@@ -28,6 +28,6 @@ As discussed earlier, since at present this application is an MVP version of wha
 3. Ability to upload/view video demos
 4. Scalability (to handle chatting/email, etc)
 
-License:
+**License**:
 
 Learn abacus is licensed under MIT license. Please see the [license](https://github.com/payaljoshi0189/learn-abacus/blob/master/LICENSE) for more details.
